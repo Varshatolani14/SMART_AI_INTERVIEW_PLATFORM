@@ -106,16 +106,3 @@ We welcome contributions to improve the functionality of RucRut. If you'd like t
 3. Submit a pull request.
 
 ---
-
-## **License**
-
-This project is licensed under the **3DSF License**.
-
----
-
-## **Contact**
-
-For any inquiries, you can reach out to the developers:
-
-- **Omar NOUIH** - [Email](omarnouih@gmail.com)
-- **Salma SAHL** - [Email](sahlsalma56@gmail.com)
